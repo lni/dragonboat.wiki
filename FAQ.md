@@ -36,7 +36,9 @@ CGO_LDFLAGS="-L/usr/local/lib -lrocksdb" go build xyz
 
 **Q:** What is the status for other CPU/OS support.
 
-**A:** Linux/AMD64 is the most tested platform. MacOSX/Darwin is also supported. Dragonboat is also known to work on Linux/ARM64，it has been tested on both Amazon EC2's A1 instances and scaleway.com's ARM cloud. 32bit platforms such as Linux/386 will not be supported. Windows will not be supported.
+**A:** Linux/AMD64 is the most tested platform. MacOSX/Darwin can be used as your DEV/TEST environment. Dragonboat is also known to work on Linux/ARM64，it has been tested on both Amazon EC2's A1 instances and scaleway.com's ARM cloud. 32bit platforms such as Linux/386 will not be supported. Windows will not be supported.
+
+MacOSX/Darwin should not be used in production, see [this issue](https://github.com/golang/go/issues/26650). A warning message is emitted every time when you start NodeHost on Darwin.
 
 **Q:** Go module support?
 
