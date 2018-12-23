@@ -40,4 +40,4 @@ CGO_LDFLAGS="-L/usr/local/lib -lrocksdb" go build xyz
 
 **Q:** Go module support?
 
-**A:** Go module was added as preliminary support in Go 1.11, it will be finalized in the coming Go 1.12. Go module will be supported once Go 1.12 is released. 
+**A:** Go module was added as preliminary support in Go 1.11, it will be finalized in the coming Go 1.12. Go module will be supported by dragonboat once Go 1.12 is released. 
