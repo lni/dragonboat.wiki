@@ -5,6 +5,8 @@ Dragonboat supports Mutual TLS. This ensures
 * only trusted nodes can become a part of your raft groups 
 
 ## Generate Certificates
+Below is an example on how one might generate required key/cert files. 
+
 ### Generate CA certificate and key
 ```
 openssl genrsa -out ca.key 4096
