@@ -12,7 +12,7 @@ RACE=1 TEST_TO_RUN=TestObserverWillNotVoteInElection make test-raft
 ```
 
 ### Running monkey tests
-We use 22 cores 2.8GHz Xeon servers each with 64G memory for running monkey tests.   
+We use 22 cores 2.8GHz Xeon servers each with 64G memory for running monkey tests. See doc/test.md for more details on our monkey tests.  
 
 On a Linux machine, first create a 14G RAMDISK using tmpfs
 ```
@@ -39,3 +39,8 @@ and unexpected error in there is any
 ```
 
 Reduce the number of monkey tests instances when there is less core count or memory on your server.
+
+### When testing your changes
+* please add tests to cover your changes
+* make sure your changes doesn't break any existing tests, fix them if you believe they are no longer valid.
+* run monkey tests
