@@ -27,6 +27,15 @@ CGO_LDFLAGS="-L/usr/local/lib -lrocksdb" CGO_CFLAGS="-I/usr/local/include" go bu
 ```
 CGO_LDFLAGS="-L/usr/local/lib -lrocksdb" go build xyz
 ```
+
+**Q:** RocksDB failed to build.
+
+**A:** Please use GCC version 5, 6 or 7 for building RocksDB. When using GCC 8, you may want to use the following command to install a more recent version of RocksDB. 
+```
+ROCKSDB_VER=5.16.6 make install-rocksdb-ull
+```
+This issue has been discussed in [#7](https://github.com/lni/dragonboat/issues/7) and [#16](https://github.com/lni/dragonboat/issues/16). 
+
 **Q:** I got the following error message when playing with those built-in tests.
 ```
 ==27559==ASan runtime does not come first in initial library list; you should either link runtime to your application or manually preload it with LD_PRELOAD.
